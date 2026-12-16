@@ -1,0 +1,11 @@
+<section class="pb-math-card" data-widget="batch">
+  <h3>Loss-Adjusted Batch Plan</h3>
+  <dl>
+    <dt>Initial Weigh Mass</dt><dd>{{ result.initial_mass|floatformat:3 }} g</dd>
+    <dt>Concentrate Mass</dt><dd>{{ result.concentrate_mass|floatformat:3 }} g</dd>
+    <dt>Carrier Mass</dt><dd>{{ result.diluent_mass|floatformat:3 }} g</dd>
+    <dt>Complete Bottles</dt><dd>{{ result.bottles }}</dd>
+    <dt>Remainder Mass</dt><dd>{{ result.remainder_mass|floatformat:3 }} g</dd>
+  </dl>
+  <p class="pb-disclaimer">{{ result.disclaimer }}</p>
+</section>

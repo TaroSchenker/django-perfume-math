@@ -1,0 +1,10 @@
+<section class="pb-math-card" data-widget="dilution">
+  <h3>Stock Dilution Plan (w/w)</h3>
+  <dl>
+    <dt>Source Stock</dt><dd>{{ result.source_mass|floatformat:3 }} g ({{ result.source_percent|floatformat:2 }}%)</dd>
+    <dt>Diluent to Add</dt><dd>{{ result.diluent_mass|floatformat:3 }} g</dd>
+    <dt>Final Mass</dt><dd>{{ result.final_mass|floatformat:3 }} g ({{ result.target_percent|floatformat:2 }}%)</dd>
+    <dt>Neat Aromatic Mass</dt><dd>{{ result.active_mass|floatformat:3 }} g</dd>
+  </dl>
+  <p class="pb-disclaimer">{{ result.disclaimer }}</p>
+</section>

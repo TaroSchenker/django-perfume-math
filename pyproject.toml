@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "django-perfume-math"
+version = "1.0.0"
+description = "Reusable MIT Django app with mass-based perfumery formulation calculators, validators, forms, and zero-link template widgets."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+dependencies = ["Django>=4.2"]
+authors = [
+  { name = "Taro Schenker", email = "contact@perfumebench.com" }
+]
+keywords = ["django", "perfumery", "formulation", "dilution", "calculator"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Framework :: Django",
+  "Framework :: Django :: 4.2",
+  "Framework :: Django :: 5.0",
+  "Framework :: Django :: 5.1",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+]
+
+[project.urls]
+Homepage = "https://perfumebench.com/"
+Documentation = "https://perfumebench.com/tools"
+Repository = "https://github.com/TaroSchenker/django-perfume-math"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["django_perfume_math*"]
+
+[tool.setuptools.package-data]
+django_perfume_math = ["templates/django_perfume_math/*.html"]

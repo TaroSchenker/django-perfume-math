@@ -1,0 +1,11 @@
+<section class="pb-math-card" data-widget="limit">
+  <h3>Caller-Supplied Constituent Limit Check</h3>
+  <dl>
+    <dt>In Concentrate</dt><dd>{{ result.in_concentrate|floatformat:4 }}%</dd>
+    <dt>In Finished Product</dt><dd>{{ result.in_finished|floatformat:4 }}%</dd>
+    <dt>Caller-Supplied Limit</dt><dd>{{ result.user_limit_percent|floatformat:4 }}%</dd>
+    <dt>Status</dt><dd>{% if result.within_user_limit %}Within supplied limit{% else %}Exceeds supplied limit{% endif %}</dd>
+    {% if result.max_fragrance_percent != None %}<dt>Max Fragrance Load at Supplied Limit</dt><dd>{{ result.max_fragrance_percent|floatformat:2 }}%</dd>{% endif %}
+  </dl>
+  <p class="pb-disclaimer">{{ result.disclaimer }}</p>
+</section>
